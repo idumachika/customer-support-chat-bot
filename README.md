@@ -1,3 +1,14 @@
+---
+title: Meridian Support Bot
+emoji: 💬
+colorFrom: slate
+colorTo: blue
+sdk: gradio
+sdk_version: "6.0.0"
+app_file: app.py
+pinned: false
+---
+
 # Meridian Customer Support Chatbot (AI engineer assessment)
 
 Deployable prototype: **Gradio** UI, **OpenAI GPT-4o-mini** (low per-conversation cost), and **MCP (Streamable HTTP)** to Meridian’s `order-mcp` service (products, customers, orders, cart/checkout via tools).
