@@ -1,14 +1,14 @@
 ---
 title: Meridian Support Bot
 emoji: 💬
-colorFrom: slate
+colorFrom: gray
 colorTo: blue
 sdk: gradio
 sdk_version: "6.13.0"
 app_file: app.py
 pinned: false
 license: apache-2.0
-short_description: "Gradio + OpenAI + MCP order tools for Meridian Electronics support"
+short_description: "Meridian support: Gradio, OpenAI, MCP order API."
 ---
 
 # Meridian Customer Support Chatbot (AI engineer assessment)
