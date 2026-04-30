@@ -8,6 +8,16 @@ from __future__ import annotations
 import builtins
 import logging
 import os
+from pathlib import Path
+
+try:
+    from dotenv import load_dotenv
+
+    # Load `.env` from the project folder, not the shell's current working directory.
+    _ENV_FILE = Path(__file__).resolve().parent / ".env"
+    load_dotenv(_ENV_FILE)
+except ImportError:
+    pass
 
 import gradio as gr
 
@@ -17,13 +27,6 @@ from meridian.mcp_session import mcp_client_session
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
-
-try:
-    from dotenv import load_dotenv
-
-    load_dotenv()
-except ImportError:
-    pass
 
 
 INTRO_MD = """
